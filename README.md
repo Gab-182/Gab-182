@@ -1,45 +1,29 @@
-<div align="center">
-  <h1>&lt; Hello/&gt;! 👋</h1>
+## Hi, I'm Ghaiath
 
-  <div>
-    <h2 style="font-size:40px;">Gab is here..</h2>
-    <img src="Logo.png" alt="My logo" width="700"/>
-    <h4>
-      Software developer at 42 Abu Dhabi. Pursuing a BSc in Computer Science at the University of the People with a background in Agricultural Engineering. 
-      Passionate about AI and Data Science, holding certifications in Python, Linux, and Machine Learning. 
-      With hands-on experience in Python development, data analysis, and data science. 
-      Awarded first place twice for machine learning & AI projects.
-    </h4>
-  </div>
+I'm a Data Science Specialist at the Department of Education and Knowledge (ADEK) in Abu Dhabi. I design, build and run AI agents and data products, from first idea to production.
 
-  <h2>My Skills</h2>
-  
-[![My Skills](https://skillicons.dev/icons?i=aws,azure,docker,nginx,heroku,wordpress,flask,linux,bash,git,github,c,cpp,java,py,pytorch,tensorflow,r,js,css,html,figma)](https://skillicons.dev)
+What I care about most is the part after the demo. That means making AI answers grounded in their sources, testing them before release, and keeping the thing running once people depend on it.
 
-🔭 I’m currently working on C/C++ projects, and Blockchain projects.
+**Website and blog:** [ghaiath.com](https://ghaiath.com)
 
-🌱 I’m currently learning Azure, C/C++, python, Ruby, BlockChain tec. 
+### Projects you can see here
 
-👯 I’m looking to collaborate on Projects,Tech Articles 
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Policy Search Agent](https://github.com/Gab-182/policy-agent-AI103-hackathon) | Answers questions about UAE and Abu Dhabi government policies, with a source for every claim. No vector database: the model reads each document's table of contents and picks the right sections. | Python, Microsoft Agent Framework, PageIndex, Docker |
+| [Sawt Al Ru'ya](https://github.com/Gab-182/SawtAlRuya) | Describes the world to people who can't see it, from a live video feed. 1st place, computer vision hackathon 2023. | Python, TensorFlow, BLIP, Transformers |
+| [CKD Predict](https://github.com/Gab-182/CKD_PREDICT) | Flags early chronic kidney disease from routine clinical data. 1st place, HealAThon. | Python, scikit-learn, XGBoost, Flask |
 
-💬 Talk to me about Python, C/C++, Freelancing Opportunities, Open Source 
+Most of my day-to-day work is internal, so it doesn't live on GitHub. I write about how I build things on [my blog](https://ghaiath.com/blog).
 
-  
-  
-  [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=gab-182&theme=gruvbox_duo&hide_border=true)](https://github.com/gab-182)  
-  
-  
-  ![Gab's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=gab-182&show_icons=true&theme=radical)
-  
-  [![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=gab-182&langs_count=9&show_icons=true&theme=radical&layout=compact)](https://github.com/gab-182/github-readme-stats)
+### Tools I use most
 
-<h2> Connect with me <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="50px"> </h2>
-<a href = 'https://www.linkedin.com/in/ghaiath-abdoush/'> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/linked-in-alt.svg"/></a> 
-<a href = 'https://www.twitter.com/Gab__182'> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/twitter.svg"/></a>  
+Python, LLMs and AI agents, RAG, scikit-learn, PyTorch, TensorFlow, SQL, Azure and Microsoft Foundry, Docker, CI/CD, Tableau, Power BI
 
+### How I got here
 
+Agricultural engineer first, then I taught myself to code. I hold the Diploma in Software Development from 42 Abu Dhabi, and I've worked in data and AI since.
 
-<br>
-</div>
+### Get in touch
 
-![](https://hit.yhype.me/github/profile?user_id=83855149)
+[ghaiath.com](https://ghaiath.com) · [LinkedIn](https://www.linkedin.com/in/ghaiath-abdoush)
