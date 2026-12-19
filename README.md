@@ -1,4 +1,4 @@
-<a href="https://ghaiath.com"><img alt="Ghaiath Abdoush. AI Engineer. Builds AI agents for government. Production architecture for AI products." src="assets/banner-light.jpg" width="100%"></a>
+<a href="https://ghaiath.com"><img alt="Ghaiath Abdoush. AI Engineer. Applied Data Science. Production AI for government. Production architecture for AI products." src="assets/banner-light.jpg" width="100%"></a>
 
 ### About
 
